@@ -1,9 +1,9 @@
 
 # Mya Soe Kyi ![Profile Views](https://komarev.com/ghpvc/?username=myasoekyi&label=Views&color=0078D4&style=flat)
 
-**Software Engineer · .NET Developer · System Integration**
+**Software Engineer · System Analyst · System Integration**
 
-I'm a Software Engineer with over 7 years of professional experience in Singapore's IT industry, specialising in C#/.NET development, enterprise system integration, cloud migration and application support.
+I'm a Software Engineer with over 5 years of professional experience in Singapore's IT industry, specialising in C#/.NET development, enterprise system integration, cloud migration and application support.
 
 I hold a Master of Computer and Information Sciences from Auckland University of Technology (AUT), New Zealand, where I expanded my technical knowledge in cloud computing, data science, artificial intelligence and information security.
 
@@ -18,7 +18,7 @@ Alongside my professional experience, I have gained hands-on experience with Rea
 | **Backend** | C#, VB.NET, .NET, ASP.NET Core, MVC, Entity Framework, REST APIs |
 | **Frontend** | React, JavaScript, HTML, CSS, jQuery, AJAX |
 | **Database** | Microsoft SQL Server, MySQL |
-| **System Integration** | REST, SOAP, JSON, XML, IBM MQ, IBM DataPower, WCF |
+| **System Integration** | REST, SOAP, JSON, XML, IBM DataPower, WCF |
 | **Cloud & DevOps** | Microsoft Azure, AWS, Docker, CI/CD |
 | **AI & Data Science** | Python, R, Machine Learning, LLMs, Knowledge Graphs, GraphRAG, Neo4j |
 | **Development Tools** | Git, GitHub, SVN, TFS, Jira, Visual Studio, RStudio, Jupyter Notebook |
