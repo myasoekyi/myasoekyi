@@ -1,5 +1,5 @@
 
-# Mya Soe Kyi ![Profile Views](https://komarev.com/ghpvc/?username=myasoekyi&label=Views&color=0078D4&style=flat)
+# Mya Soe Kyi 
 
 **Software Engineer · System Analyst · System Integration**
 
