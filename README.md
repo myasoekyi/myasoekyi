@@ -49,6 +49,12 @@ University of Yangon, Myanmar — 2014
 **Bachelor of Computer Science**  
 University of Computer Studies, Mandalay, Myanmar — 2012
 
+## Open to Work
+
+Open to opportunities in Software Engineering, .NET Development, 
+System Analysis, System Integration and Application Support 
+across New Zealand, Singapore and worldwide.
+
 ## Connect with Me
 
 - Location: Auckland, New Zealand
